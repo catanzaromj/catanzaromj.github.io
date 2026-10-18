@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Senior Scientist | ML Engineer, <a href=https://geomdata.com>Geometric Data Analytics, Inc.</a>
+subtitle: Principal Scientist | CEO, <a href=https://marcelintel.com>Marcel Intelligence</a>
 
 profile:
   align: right
@@ -22,7 +22,10 @@ I am a mathematician turned ML engineer interested in solving
 problems in big data and machine learning. I build and deploy ML
 systems with a focus on problems where geometry and structure matter.
 
-As a Senior Scientist at Geometric Data Analytics, I've designed and trained RL
+I've recently co-founded Marcel Intelligence to help research teams and startups
+to get the most out of their data. We've built image segmentation pipelines,
+developed novel algorithms, and built automated workflows to help our clients.
+In my previous role as a Senior Scientist at Geometric Data Analytics, I designed and trained RL
 agents for multi-agent coordination systems, built tabular diffusion models with
 auxiliary networks to help guide sampling, and developed Integer Programming
 problems to understand flows in a logistics network. These solutions are

@@ -1,28 +1,37 @@
 {
   "basics": {
     "name": "Michael J. Catanzaro",
-    "label": "Senior Scientist",
+    "label": "Principal Scientist",
     "image": "",
-    "email": "mcatanzaro@pm.me",
+    "email": "catanzaromj@pm.me",
     "phone": "",
     "url": "https://catanzaromj.github.io/",
     "summary": "",
     "location": {
-      "address": "2712 Broadway St",
-      "postalCode": "CA 94115",
-      "city": "San Francisco",
+      "address": "",
+      "postalCode": "",
+      "city": "",
       "countryCode": "US",
-      "region": "California"
+      "region": "Michigan"
     }
   },
   "work": [
+    {
+      "name": "Marcel Intelligence, LLC",
+      "location": "Chicago, IL",
+      "position": "Principal Scientist",
+      "url": "https://marcelintel.com",
+      "startDate": "2026-06-01",
+      "endDate": "present",
+      "summary": "Performed fundamental research to enhance and understand machine learning algorithms using the tools of Topological Data Analysis. Wrote production-level Python code, served as PI on research projects, and acquired new funding."
+    },
     {
       "name": "Geometric Data Analytics, Inc.",
       "location": "Durham, NC",
       "position": " Senior Scientist",
       "url": "https://geomdata.com",
       "startDate": "2022-06-13",
-      "endDate": "present",
+      "endDate": "2026-06-01",
       "summary": "Perform fundamental research to enhance and understand machine learning algorithms using the tools of Topological Data Analysis. Write performant Python code, serve as PI on research projects, and acquire new funding."
     },
     {
