@@ -16,35 +16,30 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Hello!
+I'm a mathematician who builds machine learning systems. I'm the co-founder and
+CEO of [Marcel Intelligence](https://marcelintel.com), where we help research
+teams and startups make better use of their data.
 
-I am a mathematician turned ML engineer interested in solving
-problems in big data and machine learning. I build and deploy ML
-systems with a focus on problems where geometry and structure matter.
+I started out in algebraic topology. I did my PhD at Wayne State with
+[John Klein](http://www.klein.wayne.edu/) and
+[Vladimir Chernyak](https://clasprofiles.wayne.edu/profile/av3651), finishing in
+2016 with a thesis on stochastic currents. During grad school I also worked on
+using topology to count exciton states in molecules. I went on to a postdoc at
+the University of Florida, mentored by
+[Peter Bubenik](https://people.clas.ufl.edu/peterbubenik/), and then became an
+Assistant Professor at Iowa State. Over those years my work shifted toward
+topological data analysis. I applied persistent homology to fMRI data, fractals,
+and deep perception models, and worked on the theory of multiparameter
+persistence.
 
-I've recently co-founded Marcel Intelligence to help research teams and startups
-to get the most out of their data. We've built image segmentation pipelines,
-developed novel algorithms, and built automated workflows to help our clients.
-In my previous role as a Senior Scientist at Geometric Data Analytics, I designed and trained RL
-agents for multi-agent coordination systems, built tabular diffusion models with
-auxiliary networks to help guide sampling, and developed Integer Programming
-problems to understand flows in a logistics network. These solutions are
-containerized using Docker and often deployed as microservices on AWS and Google
-Cloud Run.
+Eventually I found the applied problems more interesting than the theory, and I
+wanted to spend more of my time building real software, so I left academia for
+industry. As a Senior Scientist at Geometric Data Analytics, I trained multi-agent reinforcement
+learning agents that take advantage of topological structure, built tabular
+diffusion models with auxiliary networks to guide sampling, and wrote integer
+programs to model flows through a logistics network. Most of this shipped as
+Docker services on AWS and Google Cloud Run.
 
-My research background in algebraic topology and topological data analysis
-(TDA) provides me with a practical toolkit. I often use persistent homology and
-related methods to uncover geometric structure in ML problems that standard
-techniques miss. I've applied these techniques to a variety of applied problems,
-ranging from understanding deep perception models, analyzing fMRI data, and
-fractal geometry. Once upon a time, I studied stochastic topology and empirical
-currents as they arise in physics and statistical mechanics.
-
-Previously,
-I was an Assistant Professor at Iowa State University and
-a postdoc at the University of Florida.
-I earned my PhD in 2016 under the supervision of [John Klein](http://www.klein.wayne.edu/)
-and [Vladimir Chernyak](https://clasprofiles.wayne.edu/profile/av3651) and
-was mentored by [Peter Bubenik](https://people.clas.ufl.edu/peterbubenik/) as a postdoc.
-
-I like to do lots of other things besides machine learning, math, and physics.
+At Marcel we've built image segmentation pipelines, new algorithms, and
+automated workflows for our clients. I still reach for topology a lot, because
+it often picks up structure in data that standard methods miss.
